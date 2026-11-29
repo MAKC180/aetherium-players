@@ -1,6 +1,11 @@
 {
   "players": [
     {
+      "nick": "abarrmott",
+      "salt": "8a65f7f18e7f50de31360643e5b3eeae",
+      "hash": "eef8978cf344602695e13ae2126a4f600fd1ec93d80fcef11d6e95746333f26c"
+    },
+    {
       "nick": "bobik",
       "salt": "d941dc3c35a27f9686999a09750df7e2",
       "hash": "66b07bf88257e4f7c28489834bbd6ea593d5e1b5db3becf0e095f133e87cdb25"
