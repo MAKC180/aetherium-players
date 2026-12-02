@@ -54,6 +54,11 @@
       "nick": "Swardg1f1",
       "salt": "2e62d6ab14bf4d29f13961ef53f706ac",
       "hash": "1d97537aede8730afad1c3f30d4cea543b875e0c4e048f54a6bb3cba90a5607c"
+    },
+    {
+      "nick": "Zhemchuzhina",
+      "salt": "9dbf6be9cf682338586f90f6ae20afe7",
+      "hash": "ffdf2878401ae54c2c9f5fd733440e74cec509cc88768daefd7829753db19129"
     }
   ]
 }
