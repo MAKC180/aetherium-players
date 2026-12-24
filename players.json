@@ -11,6 +11,11 @@
       "hash": "66b07bf88257e4f7c28489834bbd6ea593d5e1b5db3becf0e095f133e87cdb25"
     },
     {
+      "nick": "Foxy_2",
+      "salt": "03693034e5f0beef573d8ab241596907",
+      "hash": "47692d4cbf1c667a767cfa1d4f66112853613f6962fd873c377d694aa639feb1"
+    },
+    {
       "nick": "Foxy_game777",
       "salt": "b7f5a63b134f9322f7792e55b4224aa4",
       "hash": "6050bf7401d2ee0eb7629318e6b3d4c2ada19308cabad69c38227f540b7e085d"
